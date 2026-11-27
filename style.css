@@ -1,0 +1,19 @@
+:root{--ink:#1a1020;--sun:#ffcf1f;--red:#e8312a;--teal:#17b8a6;--pap:#fff4d6;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+html,body{height:100%;margin:0;background:#000;color:var(--pap);font-family:Bangers,Impact,sans-serif;letter-spacing:1px;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none}
+#wrap{position:relative;margin:0 auto;background:var(--ink)}
+canvas{width:100%;height:100%;display:block}
+#ui{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:14px;background:radial-gradient(circle at 50% 15%,#ffcf1f44,#1a1020 70%),#1a1020;overflow:auto;text-align:center;touch-action:pan-y}
+#ui.h{display:none}
+h1{margin:0 0 6px;font-size:54px;line-height:.9;color:var(--sun);text-shadow:3px 3px 0 var(--red),6px 6px 0 #000;transform:rotate(-4deg)}
+h2{margin:0;font-size:30px;color:var(--sun)}
+p{margin:0;font-size:17px;opacity:.85}
+.b{font:inherit;font-size:24px;letter-spacing:1px;color:#1a1020;background:var(--sun);border:3px solid #000;border-radius:12px;padding:10px 22px;min-width:230px;box-shadow:4px 4px 0 #000;cursor:pointer}
+.b:active{transform:translate(3px,3px);box-shadow:1px 1px 0 #000}
+.b.r{background:var(--red);color:#fff}.b.t{background:var(--teal)}.b.s{font-size:18px;min-width:0;padding:6px 14px}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%}
+.cd{background:var(--pap);color:var(--ink);border:3px solid #000;border-radius:12px;padding:6px;box-shadow:3px 3px 0 #000;font-size:17px;line-height:1.1;cursor:pointer}
+.cd.l{opacity:.55}
+.cd canvas{width:72px;height:90px;margin:auto}
+#ui.ls{flex-direction:row;flex-wrap:wrap;justify-content:center;align-content:center}#ui.ls .g{grid-template-columns:repeat(4,1fr);max-width:620px}#ui.ls h1{font-size:40px;width:100%}#ui.ls h2,#ui.ls p{width:100%}#ui.ls img{max-width:240px}
+#pz{position:absolute;left:50%;top:6px;transform:translateX(-50%);width:34px;height:34px;padding:0;min-width:0;font-size:16px;border-radius:50%;display:none}
